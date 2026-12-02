@@ -10,6 +10,4 @@ I'm an IT Specialist working in healthcare and a cybersecurity student.
 
 I'm just a regular guy that finds computers to be highly interesting. I work as an IT Specialist in the Healthcare industry, trying to make everything work as it's supposed to. On the weekend I usually spend time at the university studying cybersec or enjoying nature. I also used to design and develop websites for a living for some time.
 
-Studying IT isn't easy but I really enjoy it. Since almost everyone uses some kind of a computer on the daily basis I think it's nice to know a thing or two about them :)
-
-If you'd like to say hi feel free to contact me 💬
+Studying IT isn't easy but I really enjoy it. Since almost everyone uses some kind of a computer on the daily basis I believe it's nice to know a thing or two about them :)
